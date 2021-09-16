@@ -1,13 +1,13 @@
 # Assignment setup instructions
 
-## Steps:
+### Steps:
 
-### Postgreesql
+#### Postgreesql
 
 * Ensure docker is not active
 * `brew services start postgresql` 
 
-### App setup
+#### App setup
 
 * `cd Workspace/citizenlab`
 * `rails new citizenlab_assignment --databasse=postgresql`
@@ -16,7 +16,7 @@
 * `rails db:migrate`
 * `rails s`
 
-### Stimulus installation
+#### Stimulus installation
 * `yarn add stimulus`
 * `mkdir app/javascript/controllers`
 * `touch app/javascript/controllers/index.js`
@@ -34,7 +34,7 @@ const context = require.context(".", true, /\.js$/)
 application.load(definitionsFromContext(context))
 ```
 
-### Bootstrap installation
+#### Bootstrap installation
 * `yarn add bootstrap@5.0.0-beta2`
 * `yarn add @popperjs/core@2.0.0-alpha.1`
 * `mkdir app/frontend`
@@ -74,7 +74,7 @@ to
 * `bin/rails assets:clobber`
 * `bin/rails webpacker:compile`
 
-### Rspec installation
+#### Rspec installation
 * `echo 'gem "rspec-rails", group: [:development, :test]' >> Gemfile`
 * `bundle install`
 * `rails g rspec:install`
