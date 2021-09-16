@@ -71,8 +71,8 @@ to
 ```
 <%= stylesheet_pack_tag 'application', media: 'all', 'data-turbolinks-track': 'reload' %>
 ```
-* bin/rails assets:clobber
-* bin/rails webpacker:compile
+* `bin/rails assets:clobber`
+* `bin/rails webpacker:compile`
 
 ### Rspec installation
 * `echo 'gem "rspec-rails", group: [:development, :test]' >> Gemfile`
