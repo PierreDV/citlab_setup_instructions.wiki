@@ -57,7 +57,6 @@ application.load(definitionsFromContext(context))
 * in `app/javascript/packs/application.js` add,
 ```
 import '../bootstrap_imports.js'
-
 ```
 * `touch app/javascripts/packs/application.scss`
 * in `app/javascript/packs/application.scss` add,
