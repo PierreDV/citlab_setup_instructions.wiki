@@ -13,6 +13,7 @@
 * `rails new citizenlab_assignment --databasse=postgresql`
 * `cd citizenlab_assignment`
 * `bundle`
+* `rails db:create`
 * `rails db:migrate`
 * `rails s`
 
