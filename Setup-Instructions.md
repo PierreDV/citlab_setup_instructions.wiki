@@ -10,7 +10,7 @@
 #### App setup
 
 * `cd Workspace/citizenlab`
-* `rails new citizenlab_assignment --databasse=postgresql`
+* `rails new citizenlab_assignment -T --databasse=postgresql`
 * `cd citizenlab_assignment`
 * `bundle`
 * `rails db:create`
