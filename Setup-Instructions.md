@@ -42,7 +42,7 @@ application.load(definitionsFromContext(context))
 ```
 import 'bootstrap'
 ```
-* `touch app/javascripts/packs/application.scss`
+* `touch app/javascript/packs/application.scss`
 * in `app/javascript/packs/application.scss` add,
 ```
 @import "~bootstrap/scss/bootstrap"; 
